@@ -12,6 +12,7 @@ function Chatbot() {
   const [chat, setChat] = useState([]);
   const [loading, setLoading] = useState(false);
   const messagesEndRef = useRef(null);
+  const apiUrl = import.meta.env.VITE_API_URL;
 
   // Auto-scroll to bottom when new messages appear
   useEffect(() => {
@@ -53,7 +54,7 @@ function Chatbot() {
     try {
       setLoading(true);
       const res = await axios.post(
-        "http://localhost:5000/chat",
+        `${apiUrl}/chat`,
         { message: userMessage },
         {
           headers: { "Content-Type": "application/json" },
