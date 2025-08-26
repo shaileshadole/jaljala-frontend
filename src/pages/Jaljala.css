@@ -1,0 +1,288 @@
+/* .formContainer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 100vh;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    background-color: rgb(43, 43, 43);
+    border-radius: 10px;
+}
+
+.form h2{
+    margin-bottom: 20px;
+}
+
+
+.form input{
+    min-height: 40px;
+    background: transparent;
+    border-radius: 10px;
+    padding: 10px;
+    outline: none;
+    border: 1px solid #ff6629;
+    color: white;
+}
+
+.form button{
+    min-height: 40px;
+    background: #ff6629;
+    border-radius: 10px;
+    padding: 10px;
+    outline: none;
+    color: rgb(255, 255, 255);
+    font-size: 1.1rem;
+    font-weight: 700;
+    transition: all 0.3s ease-in-out;
+}
+
+.form button:hover{
+    background: #ff4800cd;
+    cursor: pointer;
+}
+ */
+
+
+
+ /* Jaljala.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.form, .form.flex {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.input-container, .input-container.flex {
+  position: relative;
+}
+
+
+.jaljala-container {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  color: #e6e6e6;
+}
+
+/* Animated background */
+.jaljala-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  z-index: -2;
+}
+
+/* Stars effect */
+.stars {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwMCIgaGVpZ2h0PSIyMDAwIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPgo8Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9IjEiIGZpbGw9IiNmZmYiIG9wYWNpdHk9IjAiIHN0eWxlPSJhbmltYXRpb246IHR3aW5rbGUgNWluZmluaXRlIGFsdGVybmF0ZTsgYW5pbWF0aW9uLWRlbGF5OiAwczsiPgo8YW5pbWF0ZSBhdHRyaWJ1dGVOYW1lPSJvcGFjaXR5IiB2YWx1ZXM9IjA7MTswIiBrZXlUaW1lcz0iMDswLjU7MSIgZHVyPSIyIiBiZWdpbj0iMHMiIHJlcGVhdENvdW50PSJpbmRlZmluaXRlIi8+CjxhbmltYXRlIGF0dHJpYnV0ZU5hbWU9InIiIHZhbHVlcz0iMTsyOzEiIGtleVRpbWVzPSIwOzAuNTsxIiBkdXI9IjIiIGJlZ2luPSIwcyIgcmVwZWF0Q291bnQ9ImluZGVmaW5pdGUiLz4KPC9jaXJjbGU+Cjwvc3ZnPg==') repeat;
+  animation: stars-animation 200s linear infinite;
+  z-index: -1;
+}
+
+@keyframes stars-animation {
+  from { background-position: 0 0; }
+  to { background-position: 100% 100%; }
+}
+
+.twinkling {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  animation: twinkling 5s ease-in-out infinite alternate;
+  z-index: -1;
+}
+
+@keyframes twinkling {
+  0% { opacity: 0.3; }
+  100% { opacity: 0.7; }
+}
+
+.jaljala-content {
+  width: 100%;
+  max-width: 480px;
+  padding: 20px;
+  z-index: 1;
+}
+
+.formContainer {
+  background: rgba(30, 30, 46, 0.8);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 25px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.form-header {
+  text-align: center;
+}
+
+.form-icon {
+  font-size: 50px;
+  margin-bottom: 15px;
+  filter: drop-shadow(0 0 10px rgba(91, 91, 255, 0.5));
+}
+
+.form-header h2 {
+  font-weight: 600;
+  font-size: 24px;
+  color: #f2f2f2;
+  margin-bottom: 8px;
+}
+
+.form-header p {
+  font-size: 14px;
+  color: #a0a0b3;
+}
+
+.input-container {
+  position: relative;
+}
+
+.jaljalaInput {
+  width: 100%;
+  background: rgba(44, 44, 63, 0.7);
+  border: 2px solid #39394b;
+  border-radius: 12px;
+  padding: 16px 20px;
+  padding-left: 10px;
+  color: #e6e6e6;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.jaljalaInput:focus {
+  border-color: #5b5bff;
+  box-shadow: 0 0 0 3px rgba(91, 91, 255, 0.3);
+}
+
+.jaljalaInput::placeholder {
+  color: #6c6c85;
+}
+
+
+/* ___________ */
+/* Update the input selector in Jaljala.css */
+.jaljalaInput {
+  width: 100%;
+  background: rgba(44, 44, 63, 0.7);
+  border: 2px solid #39394b;
+  border-radius: 12px;
+  padding: 16px 20px;
+  color: #e6e6e6;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.jaljalaInput:focus {
+  border-color: #5b5bff;
+  box-shadow: 0 0 0 3px rgba(91, 91, 255, 0.3);
+}
+
+.jaljalaInput::placeholder {
+  color: #6c6c85;
+}
+
+/* ________ */
+
+.submit-button {
+  background: linear-gradient(135deg, #5b5bff 0%, #4a4ae6 100%);
+  border: none;
+  border-radius: 12px;
+  padding: 16px 24px;
+  color: white;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 4px 15px rgba(91, 91, 255, 0.3);
+}
+
+.submit-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(91, 91, 255, 0.4);
+}
+
+.submit-button:active {
+  transform: translateY(0);
+}
+
+.hint-box {
+  background: rgba(30, 30, 46, 0.6);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.hint-box h3 {
+  font-weight: 600;
+  font-size: 16px;
+  color: #f2f2f2;
+  margin-bottom: 8px;
+}
+
+.hint-box p {
+  font-size: 14px;
+  color: #a0a0b3;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .jaljala-content {
+    padding: 15px;
+  }
+  
+  .formContainer {
+    padding: 25px 20px;
+  }
+  
+  .form-header h2 {
+    font-size: 20px;
+  }
+}
