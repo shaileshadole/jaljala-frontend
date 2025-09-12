@@ -37,6 +37,12 @@
   color: #e6e6e6;
 }
 
+@media screen and (max-width: 768px) {
+  .chatbot-container {
+    max-width: 98vw;
+  }
+}
+
 .chat-header {
   padding: 20px;
   background: #2c2c3f;
